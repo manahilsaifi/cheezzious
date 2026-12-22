@@ -1,0 +1,86 @@
+
+/* General Styling */
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: #fff5e6;
+    text-align: center;
+}
+
+/* Header */
+header {
+    background-color: #3b1f14;
+    color: white;
+    padding: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+/* Sections */
+section {
+    padding: 40px;
+    margin: 20px;
+}
+
+h2 {
+    color: #9b351e;
+}
+
+/* Home */
+#home {
+    background-color: #f5d6a5;
+    padding: 70px;
+}
+
+/* Food Menu */
+.food {
+    background-color: white;
+    border: 2px solid #e5a33b;
+    padding: 20px;
+    margin: 15px auto;
+    width: 250px;
+    border-radius: 10px;
+}
+
+/* Contact Form */
+input, textarea {
+    display: block;
+    width: 80%;
+    padding: 12px;
+    margin: 12px auto;
+}
+
+button {
+    background-color: #9b351e;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #e5a33b;
+}
+
+/* Footer */
+footer {
+    background-color: #3b1f14;
+    color: white;
+    padding: 20px;
+}
+
+/* Mobile Screen */
+@media (max-width: 600px) {
+    nav a {
+        display: block;
+        margin: 10px;
+    }
+
+    .food {
+        width: 80%;
+    }
+}

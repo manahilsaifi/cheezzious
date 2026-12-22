@@ -1,0 +1,20 @@
+
+Project Name: Cheezziouss
+
+Prompt 1:
+Create a restaurant website named Cheezziouss.
+
+Prompt 2:
+Generate an About Us section for a restaurant.
+
+Prompt 3:
+Generate food descriptions for pizza,
+burger and loaded fries.
+
+Prompt 4:
+Generate contact information content
+for a restaurant website.
+
+Prompt 5:
+Suggest a simple restaurant website design
+using brown, cream and golden colours.
